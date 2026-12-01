@@ -14,7 +14,7 @@ ninja.data = [{
               description: "",
               section: "Dropdown",
               handler: () => {
-                window.location.href = "/assets/pdf/Schiavone-CV-Industry-Word.pdf";
+                window.location.href = "/assets/pdf/Schiavone-CV-AI-2.pdf";
               },
             },{id: "dropdown-long-cv",
               title: "Long CV",
@@ -86,8 +86,8 @@ ninja.data = [{
           section: "News",},{id: "news-our-preprint-mumford-type-shimura-curves-contained-in-the-torelli-locus-is-now-on-arxiv-we-present-two-shimura-curves-of-mumford-type-contained-in-the-torelli-locus-one-whose-universal-family-is-a-hyperelliptic-curve-and-the-other-non-hyperelliptic-both-of-genus-4-the-jacobians-of-these-curves-are-the-first-explicit-examples-of-abelian-varieties-of-the-type-described-by-mumford-in-his-article-a-note-of-shimura-s-paper-discontinuous-groups-and-abelian-varieties-you-can-find-related-code-in-our-github-repo-in-particular-the-file-shimura-models-m-contains-equations-for-the-universal-curves-of-genus-4-mentioned-above",
           title: 'Our preprint Mumford-type Shimura curves contained in the Torelli locus is now on...',
           description: "",
-          section: "News",},{id: "news-i-participated-in-the-erdős-institute-s-data-science-boot-camp-in-addition-to-attending-video-lectures-and-completing-exercises-on-the-theory-and-practice-of-data-science-i-worked-on-a-group-project-on-developmental-linguistics-and-language-acquisition-we-used-developmental-data-from-stanford-s-wordbank-dataset-to-engineer-new-features-added-them-to-a-dataset-derived-from-the-results-of-duolingo-users-and-measured-how-much-they-improved-predictions-of-second-language-learning-you-can-find-our-article-slides-and-a-video-of-our-presentation-here-and-our-code-here",
-          title: 'I participated in the Erdős Institute’s Data Science Boot Camp. In addition to...',
+          section: "News",},{id: "news-i-completed-the-erdős-institute-s-data-science-boot-camp-in-addition-to-attending-video-lectures-and-completing-exercises-on-the-theory-and-practice-of-data-science-i-worked-on-a-group-project-on-developmental-linguistics-and-language-acquisition-we-used-developmental-data-from-stanford-s-wordbank-dataset-to-engineer-new-features-added-them-to-a-dataset-derived-from-the-results-of-duolingo-users-and-measured-how-much-they-improved-predictions-of-second-language-learning-you-can-find-our-article-slides-and-a-video-of-our-presentation-here-and-our-code-here",
+          title: 'I completed the Erdős Institute’s Data Science Boot Camp. In addition to attending...',
           description: "",
           section: "News",},{id: "projects-project-1",
           title: 'project 1',
@@ -161,6 +161,13 @@ ninja.data = [{
         section: 'Socials',
         handler: () => {
           window.open("https://orcid.org/0000-0003-2307-4291", "_blank");
+        },
+      },{
+        id: 'social-scholar',
+        title: 'Google Scholar',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://scholar.google.com/citations?user=oeBe-zgAAAAJ", "_blank");
         },
       },{
         id: 'social-arxiv',
