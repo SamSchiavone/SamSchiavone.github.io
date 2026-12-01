@@ -30,9 +30,11 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am a Ph.D. mathematician, researcher, and programmer who combines mathematical abstraction with computational tools in order to discover, analyze, and elucidate. My expertise lies in translating theoretical concepts into practical solutions.
+I am a Ph.D. mathematician, researcher, and software engineer who builds computational tools for mathematics, from large-scale pipelines and research databases to AI agent tools and systems that verify AI-generated results.
 
-Previously I was a research scientist in the <a href="https://math.mit.edu/">mathematics department at MIT</a>, supervised by <a href="https://math.mit.edu/~poonen/">Bjorn Poonen</a> and <a href="https://math.mit.edu/~drew/">Drew Sutherland</a>, as part of the <a href="https://simonscollab.icerm.brown.edu/">Simons Collaboration on Arithmetic Geometry, Number Theory, and Computation</a>. I received my Ph.D. in mathematics from <a href="https://math.dartmouth.edu/">Dartmouth College</a> in 2019 under the supervision of <a href="https://jvoight.github.io/">John Voight</a>.
+In 2026 I worked as a consultant on AI evaluation, and I am now looking for roles in AI evaluation, research engineering, and applied AI.
+
+From 2019 to 2025 I was a research scientist in the <a href="https://math.mit.edu/">mathematics department at MIT</a>, supervised by <a href="https://math.mit.edu/~poonen/">Bjorn Poonen</a> and <a href="https://math.mit.edu/~drew/">Drew Sutherland</a>, as part of the <a href="https://simonscollab.icerm.brown.edu/">Simons Collaboration on Arithmetic Geometry, Number Theory, and Computation</a>. I received my Ph.D. in mathematics from <a href="https://math.dartmouth.edu/">Dartmouth College</a> in 2019 under the supervision of <a href="https://jvoight.github.io/">John Voight</a>.
 
 <p style="text-align: center;">
   <a class="venobox" href="/assets/img/gifs/ampersand_crop3.gif">

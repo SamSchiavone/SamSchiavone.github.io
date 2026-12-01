@@ -6,7 +6,7 @@ nav_order: 1
 dropdown: true
 children:
   - title: Short resume
-    permalink: /assets/pdf/Schiavone-CV-Industry-Word.pdf
+    permalink: /assets/pdf/Schiavone-CV-AI-2.pdf
     target: _blank
     rel: external
 
